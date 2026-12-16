@@ -30,7 +30,7 @@ export default function Header() {
   // index.html restores the saved choice before the first paint.
   useEffect(() => {
     document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#1a1913' : '#d72b2a'
+    document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#1a1913' : '#d92d2a'
     try { localStorage.setItem('theme', theme) } catch { /* private mode: lasts until reload */ }
   }, [theme])
 
