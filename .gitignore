@@ -1,0 +1,54 @@
+# Dependencies
+node_modules
+
+# Build output (the host builds this itself)
+dist
+dist-ssr
+.vite
+
+# Python helper script (scripts/extract_frames.py)
+scripts/contact-sheet.jpg
+.venv
+__pycache__
+*.pyc
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.swp
+*.suo
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Hosting tools' local folders
+.netlify
+.wrangler
+.vercel
+
+# Claude Code's local settings
+.claude/settings.local.json
+
+# Optional: the original PNGs and MP4s in public/ (about 26 MB) are sources for the
+# smaller .webp files the site loads, and are not deployed. They are kept in git as a
+# backup. To keep them out of GitHub instead, remove the # from the next two lines.
+# public/*.png
+# public/*.mp4
